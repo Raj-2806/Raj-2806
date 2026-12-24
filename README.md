@@ -1,4 +1,4 @@
-#About Me:
+# About Me:
 Developing AI/ML-based applications, full-stack web solutions, and IoT projects. Exploring practical ways to integrate intelligent systems with real-world applications.<br><br><br>AI/ML projects, Data Science applications, Python development, full-stack web applications, and innovative open-source projects.<br><br>Improving my skills in advanced AI/ML, deep learning, cloud technologies, system design, and building scalable real-world applications.<br><br>Advanced Machine Learning, Deep Learning, Generative AI, Data Analytics, Cloud Computing, and modern full-stack development technologies.<br><br>Profession: Aspiring AI/ML Engineer | Python Developer<br><br><br><br>Interests: Artificial Intelligence, Machine Learning, Data Science, Full-Stack Development, IoT<br><br><br><br>Languages: Python, Java, SQL, JavaScript<br><br><br><br>Technologies: TensorFlow, Flask, React.js, Node.js, MySQL
 
 
