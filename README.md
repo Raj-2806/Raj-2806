@@ -16,7 +16,11 @@ B.Tech graduate in Artificial Intelligence & Data Science (2026), building full 
 - **Edunet Foundation / IBM SkillsBuild:** Front-End Developer Intern, June to July 2024
 - **YBI Foundation:** Cloud Computing and Big Data Intern, June 2024
 - **Slash Mark:** Machine Learning Intern, May to June 2024
-
+- 
+## Projects
+- [IoTFlow](https://github.com/Raj-2806/iotflow-ai-device-management): a React and Flask app to register devices and view simulated temperature readings.
+- [Portfolio](https://github.com/Raj-2806/Portfolio): my personal website built with HTML, CSS and JavaScript.
+- 
 ## Certifications and achievements
 - Oracle Cloud Infrastructure 2024 Generative AI Certified Professional
 - Oracle Cloud Infrastructure 2023 AI Foundations Certified Associate
