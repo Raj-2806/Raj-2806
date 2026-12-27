@@ -1,24 +1,23 @@
-# About Me:
-Developing AI/ML-based applications, full-stack web solutions, and IoT projects. Exploring practical ways to integrate intelligent systems with real-world applications.<br><br><br>AI/ML projects, Data Science applications, Python development, full-stack web applications, and innovative open-source projects.<br><br>Improving my skills in advanced AI/ML, deep learning, cloud technologies, system design, and building scalable real-world applications.<br><br>Advanced Machine Learning, Deep Learning, Generative AI, Data Analytics, Cloud Computing, and modern full-stack development technologies.<br><br>Profession: Aspiring AI/ML Engineer | Python Developer<br><br><br><br>Interests: Artificial Intelligence, Machine Learning, Data Science, Full-Stack Development, IoT<br><br><br><br>Languages: Python, Java, SQL, JavaScript<br><br><br><br>Technologies: TensorFlow, Flask, React.js, Node.js, MySQL
+# Rajganesh B
 
+B.Tech graduate in Artificial Intelligence & Data Science (2026), building full stack, machine learning and IoT projects.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rajganesh28/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rajganesh280602@gmail.com) 
+[Portfolio](https://rajganesh.pages.dev) · [LinkedIn](https://linkedin.com/in/rajganesh28) · [Email](mailto:rajganesh280602@gmail.com)
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Raj-2806&theme=shadow_blue&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Raj-2806&theme=shadow_blue&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Raj-2806&theme=shadow_blue&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+## Skills
+- **Languages:** Python, Java, JavaScript, SQL
+- **Full stack:** React.js, HTML, CSS, Flask, REST APIs, MySQL
+- **AI/ML:** Scikit-learn, Pandas, NumPy, OpenCV
+- **IoT:** Raspberry Pi, ESP32, Arduino
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Raj-2806&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## Internships
+- **Zoho:** Full Stack Developer Intern (IoT), July 2025
+- **TCS iON:** Machine Learning Intern, July to October 2024
+- **Edunet Foundation / IBM SkillsBuild:** Front-End Developer Intern, June to July 2024
+- **YBI Foundation:** Cloud Computing and Big Data Intern, June 2024
+- **Slash Mark:** Machine Learning Intern, May to June 2024
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Raj-2806&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=Raj-2806&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Certifications and achievements
+- Oracle Cloud Infrastructure 2024 Generative AI Certified Professional
+- Oracle Cloud Infrastructure 2023 AI Foundations Certified Associate
+- Top 10, Wonders of AI 2.O Hackathon
